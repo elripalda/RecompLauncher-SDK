@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# How CodeRabbit reviews pull requests here. Everything not set below keeps CodeRabbit's defaults.
+reviews:
+  auto_review:
+    enabled: true
+    # Draft pull requests are reviewed too, as soon as they open.
+    drafts: true
